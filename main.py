@@ -11,14 +11,14 @@ from app.visuals import (
 )
 
 st.set_page_config(
-    page_title="STOKINSGTHS Estoque e Rentabilidade",
+    page_title="STOKINSIGTHS Estoque e Rentabilidade",
     layout="wide",
     page_icon="📊"
 )
 
 # Logo no topo
 st.image("assets/logo.png", width=180)
-st.title("Dashboard de Estoque e Rentabilidade")
+st.title("STOKINSIGTS Estoque e Rentabilidade")
 st.markdown("### Monitoramento completo de KPIs financeiros e operacionais")
 
 # Carregar dados
