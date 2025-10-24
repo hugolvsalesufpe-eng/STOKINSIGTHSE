@@ -11,7 +11,7 @@ from app.visuals import (
 )
 
 st.set_page_config(
-    page_title="Dashboard de Estoque e Rentabilidade",
+    page_title="STOKINSGTHS Estoque e Rentabilidade",
     layout="wide",
     page_icon="📊"
 )
